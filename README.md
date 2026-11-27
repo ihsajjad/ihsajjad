@@ -63,7 +63,7 @@ I'm also strengthening my computer science fundamentals through **competitive pr
 - Actively improving problem-solving skills through competitive programming.
 - Currently focusing on C++, mathematics, algorithms, and computer science fundamentals.
 
-[![CodeChef](https://img.shields.io/badge/CodeChef-2★_Coder-5B4638?style=for-the-badge&logo=codechef&logoColor=white)](https://www.codechef.com/)
+[![CodeChef](https://img.shields.io/badge/CodeChef-2★_Coder-5B4638?style=for-the-badge&logo=codechef&logoColor=white)](https://www.codechef.com/users/ihsajjad)
 
 ### 🎯 My Goals
 
